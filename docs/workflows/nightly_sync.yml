@@ -1,0 +1,66 @@
+name: NEXUS Nightly MasterDB Sync
+
+on:
+  schedule:
+    - cron: '0 2 * * *'  # Daily at 02:00 UTC
+  workflow_dispatch:
+    inputs:
+      scenario:
+        description: 'NEXUS scenario to run'
+        required: false
+        default: 'FULL_SPECTRUM'
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install requests sqlite3 pandas pyarrow
+
+      - name: Bootstrap MasterDB
+        run: python hub/core/bootstrap.py
+
+      - name: Process communication queue
+        run: python hub/comm-queue/processor.py --batch 100
+
+      - name: Export artifacts to data/
+        run: |
+          python -c "
+          import sqlite3, json
+          from pathlib import Path
+          DB = Path('hub/core/nexus_masterdb.db')
+          if not DB.exists():
+              print('DB not found, skipping export')
+              exit(0)
+          conn = sqlite3.connect(str(DB))
+          conn.row_factory = sqlite3.Row
+          # Export agents
+          rows = conn.execute('SELECT * FROM agents').fetchall()
+          Path('data/agent-directory').mkdir(exist_ok=True)
+          with open('data/agent-directory/agents.json', 'w') as f:
+              json.dump([dict(r) for r in rows], f, indent=2)
+          # Export evidence
+          rows = conn.execute('SELECT * FROM evidence').fetchall()
+          Path('data/evidence').mkdir(exist_ok=True)
+          with open('data/evidence/evidence_register.json', 'w') as f:
+              json.dump([dict(r) for r in rows], f, indent=2)
+          conn.close()
+          print('Artifacts exported')
+          "
+
+      - name: Commit and push artifacts
+        run: |
+          git config user.name "NEXUS Hub Bot"
+          git config user.email "nexus-bot@github.com"
+          git add data/ || true
+          git diff --staged --quiet || git commit -m "chore: nightly MasterDB sync [$(date -u +%Y-%m-%dT%H:%M:%SZ)]"
+          git push || true

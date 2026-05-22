@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-05-20T21:18:34.259995+00:00",
+  "agents": [
+    {
+      "agent_id": "TIGER-01",
+      "name": "TIGER Forensic Accounting",
+      "layer": "forensic",
+      "capabilities": [
+        "ASC_810_VIE",
+        "ASC_606_revenue",
+        "ICFR_analysis",
+        "shadow_ledger",
+        "PCAOB_review",
+        "ASC_842_lease_accounting",
+        "PCAOB_AS2201_ICFR_v2"
+      ],
+      "models": [
+        "gemini-2.5-pro",
+        "claude-sonnet"
+      ],
+      "platform": "local",
+      "performance_score": 0.86,
+      "last_upskill": "2026-05-20T21:18:34.257172+00:00"
+    },
+    {
+      "agent_id": "WOLF-01",
+      "name": "WOLF Legal Attack",
+      "layer": "legal",
+      "capabilities": [
+        "michigan_unconscionability",
+        "arbitration_clause_attack",
+        "UDAP",
+        "RICO",
+        "FTC_act",
+        "michigan_RICO_precedent_2026",
+        "FTC_act_section5_2026"
+      ],
+      "models": [
+        "claude-opus-4"
+      ],
+      "platform": "local",
+      "performance_score": 0.8500000000000001,
+      "last_upskill": "2026-05-20T21:18:34.257545+00:00"
+    },
+    {
+      "agent_id": "FETTY-FM",
+      "name": "FETTY FM Orchestrator",
+      "layer": "orchestration",
+      "capabilities": [
+        "scenario_selection",
+        "task_routing",
+        "state_management",
+        "prisoners_dilemma"
+      ],
+      "models": [
+        "claude-opus-4",
+        "gpt-5"
+      ],
+      "platform": "local",
+      "performance_score": 0.85,
+      "last_upskill": null
+    },
+    {
+      "agent_id": "SUITS-01",
+      "name": "SUITS ADR Synthesis",
+      "layer": "adr",
+      "capabilities": [
+        "settlement_band_calc",
+        "prisoners_dilemma",
+        "FRE408_packaging",
+        "72hr_timeline",
+        "FRE408_structured_settlement_v3",
+        "AAA_commercial_rules_2026"
+      ],
+      "models": [
+        "gpt-5",
+        "claude-opus-4"
+      ],
+      "platform": "local",
+      "performance_score": 0.8400000000000001,
+      "last_upskill": "2026-05-20T21:18:34.258023+00:00"
+    },
+    {
+      "agent_id": "BRIDGER-01",
+      "name": "BRIDGER Cross-Domain Mapper",
+      "layer": "mapping",
+      "capabilities": [
+        "cross_domain_linking",
+        "evidence_bridging",
+        "ontology_mapping",
+        "graph_traversal",
+        "neo4j_graphrag_v2",
+        "cross_regulatory_ontology"
+      ],
+      "models": [
+        "gemini-2.5-flash"
+      ],
+      "platform": "local",
+      "performance_score": 0.8200000000000001,
+      "last_upskill": "2026-05-20T21:18:34.258469+00:00"
+    },
+    {
+      "agent_id": "CHESS-01",
+      "name": "CHESS Moat Calculator",
+      "layer": "strategy",
+      "capabilities": [
+        "moat_score_calc",
+        "rule_pressure",
+        "settlement_range",
+        "cascade_detection",
+        "prisoners_dilemma_v4",
+        "cascade_trigger_optimizer"
+      ],
+      "models": [
+        "claude-opus-4"
+      ],
+      "platform": "local",
+      "performance_score": 0.81,
+      "last_upskill": "2026-05-20T21:18:34.258892+00:00"
+    },
+    {
+      "agent_id": "MANUS-01",
+      "name": "Manus Nexos Agent",
+      "layer": "utility",
+      "capabilities": [
+        "document_analysis",
+        "multi_model_routing",
+        "prompt_maximization",
+        "143_dk_docs",
+        "nexos_143_doc_retrieval",
+        "multi_model_prompt_maximizer"
+      ],
+      "models": [
+        "nexos-gateway"
+      ],
+      "platform": "nexos",
+      "performance_score": 0.79,
+      "last_upskill": "2026-05-20T21:18:34.259289+00:00"
+    }
+  ]
+}

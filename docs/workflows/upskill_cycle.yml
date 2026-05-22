@@ -1,0 +1,46 @@
+name: NEXUS Weekly Upskill Cycle
+
+on:
+  schedule:
+    - cron: '0 4 * * 0'  # Every Sunday at 04:00 UTC
+  workflow_dispatch:
+    inputs:
+      scenario:
+        description: 'Scenario to run'
+        required: false
+        default: 'FULL_SPECTRUM'
+      iterations:
+        description: 'Number of upskill iterations'
+        required: false
+        default: '3'
+
+jobs:
+  upskill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Bootstrap MasterDB
+        run: python hub/core/bootstrap.py
+
+      - name: Run recursive upskill cycle
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NEXOS_API_KEY: ${{ secrets.NEXOS_API_KEY }}
+        run: |
+          python hub/upskill-engine/run_cycle.py \
+            --scenario "${{ github.event.inputs.scenario || 'FULL_SPECTRUM' }}" \
+            --iterations "${{ github.event.inputs.iterations || '3' }}"
+
+      - name: Commit updated agent directory
+        run: |
+          git config user.name "NEXUS Upskill Bot"
+          git config user.email "nexus-upskill@github.com"
+          git add data/agent-directory/ || true
+          git diff --staged --quiet || git commit -m "feat: upskill cycle complete [$(date -u +%Y-%m-%dT%H:%M:%SZ)]"
+          git push || true
