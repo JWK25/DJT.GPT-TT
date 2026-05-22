@@ -1,0 +1,102 @@
+{
+  "batch_name": "draftkings_comprehensive_scrape",
+  "api_provider": "tinyfish",
+  "domains": [
+    {
+      "domain": "www.draftkings.com",
+      "url": "https://www.draftkings.com/dynasty-faqs",
+      "page_type": "Dynasty FAQ",
+      "notes": "Current Dynasty Rewards overview and tier ladder including Onyx."
+    },
+    {
+      "domain": "support.draftkings.com",
+      "url": "https://support.draftkings.com/dk/en-us/draftkings-dynasty-rewards-overview?id=kb_article_view&sysparm_article=KB0010588",
+      "page_type": "Dynasty Overview",
+      "notes": "Tier credits FAQ and program overview."
+    },
+    {
+      "domain": "support.draftkings.com",
+      "url": "https://support.draftkings.com/dk/en-us/dynasty-tier-credits-overview?id=kb_article_view&sysparm_article=KB0010617",
+      "page_type": "Tier Credits",
+      "notes": "Current tier earning and accrual rules."
+    },
+    {
+      "domain": "support.draftkings.com",
+      "url": "https://support.draftkings.com/dk/en-us/crowns-overview?id=kb_article_view&sysparm_article=KB0010399",
+      "page_type": "Crowns Overview",
+      "notes": "Defines Crowns and related redemption language."
+    },
+    {
+      "domain": "sportsbook.draftkings.com",
+      "url": "https://sportsbook.draftkings.com/dynasty-tier-match-sb",
+      "page_type": "Dynasty Promo",
+      "notes": "Sportsbook tier match page."
+    },
+    {
+      "domain": "casino.draftkings.com",
+      "url": "https://casino.draftkings.com/dynasty-tier-match-casino",
+      "page_type": "Dynasty Promo",
+      "notes": "Casino tier match page."
+    },
+    {
+      "domain": "sportsbook.draftkings.com",
+      "url": "https://sportsbook.draftkings.com/vip-showcase-rewards",
+      "page_type": "VIP Showcase",
+      "notes": "VIP rewards and hosting page."
+    },
+    {
+      "domain": "sportsbook.draftkings.com",
+      "url": "https://sportsbook.draftkings.com/sportsbook-vip",
+      "page_type": "VIP Landing",
+      "notes": "Dynasty Sportsbook VIP page."
+    },
+    {
+      "domain": "sportsbook.draftkings.com",
+      "url": "https://sportsbook.draftkings.com/vippromoterms",
+      "page_type": "VIP Terms",
+      "notes": "VIP promo terms page."
+    },
+    {
+      "domain": "dynastyeliterewards.com",
+      "url": "https://dynastyeliterewards.com",
+      "page_type": "Elite Rewards",
+      "notes": "Onyx/Diamond elite rewards and experiences."
+    },
+    {
+      "domain": "sportsbook.draftkings.com",
+      "url": "https://sportsbook.draftkings.com/legal/nj-terms-of-use",
+      "page_type": "Terms of Use",
+      "notes": "State-specific Terms of Use example (NJ)."
+    },
+    {
+      "domain": "sportsbook.draftkings.com",
+      "url": "https://sportsbook.draftkings.com/legal/in-terms-of-use",
+      "page_type": "Terms of Use",
+      "notes": "State-specific Terms of Use example (IN)."
+    },
+    {
+      "domain": "www.draftkings.com",
+      "url": "https://www.draftkings.com/help/rules/1/226",
+      "page_type": "Rules & Scoring",
+      "notes": "Links into DraftKings rules and terms references."
+    },
+    {
+      "domain": "support.draftkings.com",
+      "url": "https://support.draftkings.com/dk/en-us/document-upload-criteria-overview-us?id=kb_article_view&sysparm_article=KB0010490",
+      "page_type": "Account Verification",
+      "notes": "Useful for account and document-related terms."
+    },
+    {
+      "domain": "support.draftkings.com",
+      "url": "https://support.draftkings.com/dk/en-us/how-do-i-contact-draftkings-customer-support?id=kb_article_view&sysparm_article=KB001041",
+      "page_type": "Support",
+      "notes": "Customer support entry point."
+    }
+  ],
+  "extraction_config": {
+    "include_text_content": true,
+    "include_metadata": true,
+    "include_links": true,
+    "format": "markdown"
+  }
+}

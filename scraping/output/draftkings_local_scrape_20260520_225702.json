@@ -1,0 +1,143 @@
+{
+  "batch_name": "draftkings_comprehensive_scrape",
+  "scraper_type": "local_beautifulsoup",
+  "timestamp": "2026-05-20T22:57:02.312925",
+  "total_urls": 15,
+  "results": [
+    {
+      "url": "https://www.draftkings.com/dynasty-faqs",
+      "domain": "www.draftkings.com",
+      "page_type": "Dynasty FAQ",
+      "timestamp": "2026-05-20T22:56:32.769482",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/draftkings-dynasty-rewards-overview?id=kb_article_view&sysparm_article=KB0010588",
+      "domain": "support.draftkings.com",
+      "page_type": "Dynasty Overview",
+      "timestamp": "2026-05-20T22:56:34.817012",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/dynasty-tier-credits-overview?id=kb_article_view&sysparm_article=KB0010617",
+      "domain": "support.draftkings.com",
+      "page_type": "Tier Credits",
+      "timestamp": "2026-05-20T22:56:37.330834",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/crowns-overview?id=kb_article_view&sysparm_article=KB0010399",
+      "domain": "support.draftkings.com",
+      "page_type": "Crowns Overview",
+      "timestamp": "2026-05-20T22:56:39.336053",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/dynasty-tier-match-sb",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "Dynasty Promo",
+      "timestamp": "2026-05-20T22:56:41.341431",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://casino.draftkings.com/dynasty-tier-match-casino",
+      "domain": "casino.draftkings.com",
+      "page_type": "Dynasty Promo",
+      "timestamp": "2026-05-20T22:56:43.717078",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/vip-showcase-rewards",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "VIP Showcase",
+      "timestamp": "2026-05-20T22:56:46.025074",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/sportsbook-vip",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "VIP Landing",
+      "timestamp": "2026-05-20T22:56:48.031235",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/vippromoterms",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "VIP Terms",
+      "timestamp": "2026-05-20T22:56:50.037084",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://dynastyeliterewards.com",
+      "domain": "dynastyeliterewards.com",
+      "page_type": "Elite Rewards",
+      "timestamp": "2026-05-20T22:56:52.042454",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/legal/nj-terms-of-use",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "Terms of Use",
+      "timestamp": "2026-05-20T22:56:54.284385",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/legal/in-terms-of-use",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "Terms of Use",
+      "timestamp": "2026-05-20T22:56:56.289535",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://www.draftkings.com/help/rules/1/226",
+      "domain": "www.draftkings.com",
+      "page_type": "Rules & Scoring",
+      "timestamp": "2026-05-20T22:56:58.295332",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/document-upload-criteria-overview-us?id=kb_article_view&sysparm_article=KB0010490",
+      "domain": "support.draftkings.com",
+      "page_type": "Account Verification",
+      "timestamp": "2026-05-20T22:57:00.302125",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/how-do-i-contact-draftkings-customer-support?id=kb_article_view&sysparm_article=KB001041",
+      "domain": "support.draftkings.com",
+      "page_type": "Support",
+      "timestamp": "2026-05-20T22:57:02.307329",
+      "status": "error",
+      "content": null,
+      "error": "HTTP 403"
+    }
+  ]
+}

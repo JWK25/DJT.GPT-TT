@@ -1,0 +1,173 @@
+{
+  "batch_name": "draftkings_comprehensive_scrape",
+  "scraper_type": "smart_beautifulsoup_with_browser_headers",
+  "timestamp": "2026-05-20T22:57:42.387076",
+  "total_urls": 15,
+  "results": [
+    {
+      "url": "https://www.draftkings.com/dynasty-faqs",
+      "domain": "www.draftkings.com",
+      "page_type": "Dynasty FAQ",
+      "timestamp": "2026-05-20T22:57:26.055179",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/draftkings-dynasty-rewards-overview?id=kb_article_view&sysparm_article=KB0010588",
+      "domain": "support.draftkings.com",
+      "page_type": "Dynasty Overview",
+      "timestamp": "2026-05-20T22:57:27.413830",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/dynasty-tier-credits-overview?id=kb_article_view&sysparm_article=KB0010617",
+      "domain": "support.draftkings.com",
+      "page_type": "Tier Credits",
+      "timestamp": "2026-05-20T22:57:28.677403",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/crowns-overview?id=kb_article_view&sysparm_article=KB0010399",
+      "domain": "support.draftkings.com",
+      "page_type": "Crowns Overview",
+      "timestamp": "2026-05-20T22:57:29.730960",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/dynasty-tier-match-sb",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "Dynasty Promo",
+      "timestamp": "2026-05-20T22:57:30.767177",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://casino.draftkings.com/dynasty-tier-match-casino",
+      "domain": "casino.draftkings.com",
+      "page_type": "Dynasty Promo",
+      "timestamp": "2026-05-20T22:57:32.212584",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/vip-showcase-rewards",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "VIP Showcase",
+      "timestamp": "2026-05-20T22:57:33.669822",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/sportsbook-vip",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "VIP Landing",
+      "timestamp": "2026-05-20T22:57:34.732070",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/vippromoterms",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "VIP Terms",
+      "timestamp": "2026-05-20T22:57:35.769656",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://dynastyeliterewards.com",
+      "domain": "dynastyeliterewards.com",
+      "page_type": "Elite Rewards",
+      "timestamp": "2026-05-20T22:57:36.807017",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/legal/nj-terms-of-use",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "Terms of Use",
+      "timestamp": "2026-05-20T22:57:38.123390",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/legal/in-terms-of-use",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "Terms of Use",
+      "timestamp": "2026-05-20T22:57:39.187923",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://www.draftkings.com/help/rules/1/226",
+      "domain": "www.draftkings.com",
+      "page_type": "Rules & Scoring",
+      "timestamp": "2026-05-20T22:57:40.241630",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/document-upload-criteria-overview-us?id=kb_article_view&sysparm_article=KB0010490",
+      "domain": "support.draftkings.com",
+      "page_type": "Account Verification",
+      "timestamp": "2026-05-20T22:57:41.292580",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/how-do-i-contact-draftkings-customer-support?id=kb_article_view&sysparm_article=KB001041",
+      "domain": "support.draftkings.com",
+      "page_type": "Support",
+      "timestamp": "2026-05-20T22:57:42.341440",
+      "status": "error",
+      "content": null,
+      "error": "Access Forbidden (HTTP 403) - Bot detection",
+      "status_code": 403,
+      "note": "Server may require JavaScript rendering or additional headers"
+    }
+  ]
+}

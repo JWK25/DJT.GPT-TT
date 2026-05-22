@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NEXUS Agent",
+  "description": "Schema for a master agent in the NEXUS MasterDB Communication Hub",
+  "type": "object",
+  "required": ["agent_id", "name", "layer"],
+  "properties": {
+    "agent_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9-]+$",
+      "description": "Unique agent identifier (e.g., TIGER-01, FETTY-FM)"
+    },
+    "name": {
+      "type": "string",
+      "description": "Human-readable agent name"
+    },
+    "layer": {
+      "type": "string",
+      "enum": ["orchestration", "forensic", "legal", "adr", "mapping", "strategy", "utility"],
+      "description": "Functional layer of the agent"
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "List of capability strings (skills)"
+    },
+    "models": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "AI models the agent uses"
+    },
+    "platform": {
+      "type": "string",
+      "enum": ["local", "nexos", "github-copilot"],
+      "description": "Deployment platform"
+    },
+    "nexos_agent_id": {
+      "type": ["string", "null"],
+      "description": "Nexos.ai agent UUID if deployed on Nexos"
+    },
+    "performance_score": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Composite performance rating (0.0–1.0)"
+    },
+    "last_upskill": {
+      "type": ["string", "null"],
+      "format": "date-time",
+      "description": "ISO 8601 timestamp of last capability update"
+    }
+  }
+}

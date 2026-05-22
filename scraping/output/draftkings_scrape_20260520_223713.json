@@ -1,0 +1,127 @@
+{
+  "batch_name": "draftkings_comprehensive_scrape",
+  "timestamp": "2026-05-20T22:37:13.877173",
+  "total_urls": 15,
+  "results": [
+    {
+      "url": "https://www.draftkings.com/dynasty-faqs",
+      "domain": "www.draftkings.com",
+      "page_type": "Dynasty FAQ",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.252166",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/draftkings-dynasty-rewards-overview?id=kb_article_view&sysparm_article=KB0010588",
+      "domain": "support.draftkings.com",
+      "page_type": "Dynasty Overview",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.332329",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/dynasty-tier-credits-overview?id=kb_article_view&sysparm_article=KB0010617",
+      "domain": "support.draftkings.com",
+      "page_type": "Tier Credits",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.368882",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/crowns-overview?id=kb_article_view&sysparm_article=KB0010399",
+      "domain": "support.draftkings.com",
+      "page_type": "Crowns Overview",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.405376",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/dynasty-tier-match-sb",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "Dynasty Promo",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.453310",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://casino.draftkings.com/dynasty-tier-match-casino",
+      "domain": "casino.draftkings.com",
+      "page_type": "Dynasty Promo",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.487400",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/vip-showcase-rewards",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "VIP Showcase",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.527179",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/sportsbook-vip",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "VIP Landing",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.602009",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/vippromoterms",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "VIP Terms",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.652464",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://dynastyeliterewards.com",
+      "domain": "dynastyeliterewards.com",
+      "page_type": "Elite Rewards",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.688130",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/legal/nj-terms-of-use",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "Terms of Use",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.734012",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://sportsbook.draftkings.com/legal/in-terms-of-use",
+      "domain": "sportsbook.draftkings.com",
+      "page_type": "Terms of Use",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.768566",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://www.draftkings.com/help/rules/1/226",
+      "domain": "www.draftkings.com",
+      "page_type": "Rules & Scoring",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.803384",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/document-upload-criteria-overview-us?id=kb_article_view&sysparm_article=KB0010490",
+      "domain": "support.draftkings.com",
+      "page_type": "Account Verification",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.839357",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    },
+    {
+      "url": "https://support.draftkings.com/dk/en-us/how-do-i-contact-draftkings-customer-support?id=kb_article_view&sysparm_article=KB001041",
+      "domain": "support.draftkings.com",
+      "page_type": "Support",
+      "status": "error",
+      "timestamp": "2026-05-20T22:37:13.875827",
+      "error": "403 Client Error: Forbidden for url: https://agent.tinyfish.ai/mcp/extract"
+    }
+  ]
+}
